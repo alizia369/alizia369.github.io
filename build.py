@@ -408,8 +408,8 @@ def build_teaching():
       <div class="two">
         <div>
           <ul class="entries">
-            <li><div class="h">La Trobe University</div><div class="s">Data Analysis and Design (casual lecturer)</div></li>
-            <li><div class="h">Griffith University, 2014–2021</div><div class="s">Lecturer and lab instructor: Sensor Networks (3706ICT) and Introduction to Big Data Analytics (7030ICT) during the ARC Hub postdoc; Introduction to Programming (1001ICT), Software Development (1802ICT), Programming Principles (7001ICT), Software Engineering, Advanced Programming and Software Design. Student Coach for first-year ICT students.</div></li>
+            <li><div class="h">La Trobe University</div><div class="s">Data Analysis and Design (casual lecturer, 2026)</div></li>
+            <li><div class="h">Griffith University, 2014–2021</div><div class="s">Sessional lecturer and lab instructor: Sensor Networks (3706ICT) and Introduction to Big Data Analytics (7030ICT) during the ARC Hub postdoc; Introduction to Programming (1001ICT), Software Development (1802ICT), Programming Principles (7001ICT), Software Engineering, Advanced Programming and Software Design. Student Coach for first-year ICT students.</div></li>
             <li><div class="h">Australian National University</div><div class="s">Teaching in computing courses</div></li>
           </ul>
         </div>
@@ -492,7 +492,7 @@ def build_resume():
             <li><div class="h">Adjunct appointments</div><div class="s">CSIRO and the Australian National University</div></li>
             <li><div class="h">Postdoctoral Research Fellow</div><div class="s">MLAI Future Science Platform, Australian National University and CSIRO</div></li>
             <li><div class="h">Research Fellow (postdoctoral)</div><div class="s">ARC Hub for Driving Farming Productivity and Disease Prevention, Griffith University</div></li>
-            <li><div class="h">Lecturer, lab instructor and student coach</div><div class="s">Griffith University</div></li>
+            <li><div class="h">Sessional lecturer, lab instructor and student coach</div><div class="s">Griffith University</div></li>
             <li><div class="h">Software architect and programmer</div><div class="s">Griffith Online Team, Griffith University</div></li>
             <li><div class="h">Assistant Professor</div><div class="s">COMSATS University, Pakistan</div></li>
             <li><div class="h">Research Scholar</div><div class="s">NICTA, Australia</div></li>

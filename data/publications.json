@@ -66,7 +66,8 @@
     "code": "https://github.com/alizia369/TopoOT"
    },
    "featured": true,
-   "selected": true
+   "selected": true,
+   "note": "Accepted"
   },
   {
    "year": 2026,
@@ -281,6 +282,32 @@
    "links": {
     "arxiv": "https://arxiv.org/abs/2603.09484"
    },
+   "selected": false
+  },
+  {
+   "year": 2026,
+   "title": "Fine-Grained Pixel-Wise Hyperspectral Land-Cover Classification in Large-Scale Scenes Using Patch-Based Hypergraph Feature Enrichment",
+   "authors": "M. Husnain, A. Zia, V. Rolland, J. Zhou",
+   "venue": "IEEE International Geoscience and Remote Sensing Symposium (IGARSS)",
+   "short": "IGARSS",
+   "type": "conference",
+   "topics": [
+    "hyperspectral"
+   ],
+   "links": {},
+   "selected": false
+  },
+  {
+   "year": 2026,
+   "title": "Region Consistent Hypergraph-Regularised Learning for Coastal Wetland Hyperspectral Mapping Under Noisy Annotations",
+   "authors": "D. Effah, A. Zia, M. Awrangjeb, Y. Gao",
+   "venue": "IEEE International Geoscience and Remote Sensing Symposium (IGARSS)",
+   "short": "IGARSS",
+   "type": "conference",
+   "topics": [
+    "hyperspectral"
+   ],
+   "links": {},
    "selected": false
   },
   {
